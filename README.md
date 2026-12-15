@@ -64,28 +64,33 @@
 <tr>
 <td width="100%" valign="top">
 
-<h3>Gravitational Waves from Green's Function Decomposition for a Kerr Black Hole: I. Equatorial ISCO Plunge</h3>
+<h3>Gravitational waves from Green's function decomposition for a Kerr black hole: Equatorial innermost stable circular orbit plunge</h3>
 
 <p><b>Junquan Su</b>, Neev Khera, Abhishek Chowdhuri, Marc Casals, and Huan Yang<br>
-arXiv:2608.17943 [gr-qc] (2026)</p>
+<i>Physical Review D</i> (2026, accepted)<br>
+arXiv:2608.17943 [gr-qc]</p>
 
 <p>
 <a href="https://arxiv.org/pdf/2608.17943"><img src="https://img.shields.io/badge/PDF-arXiv-444c56?style=flat-square" alt="PDF"></a>
+<a href="https://link.aps.org/doi/10.1103/ynhq-9gst"><img src="https://img.shields.io/badge/Journal-Phys.%20Rev.%20D-6e7781?style=flat-square" alt="Journal"></a>
 <a href="https://arxiv.org/abs/2608.17943"><img src="https://img.shields.io/badge/arXiv-2608.17943-b31b1b?style=flat-square" alt="arXiv"></a>
+<a href="https://github.com/JunquanSu/KerrDecompositionData"><img src="https://img.shields.io/badge/Data-GitHub-2da44e?style=flat-square&logo=github" alt="Data"></a>
 </p>
 
 <details>
 <summary><b>BibTeX</b></summary>
 
 ```bibtex
-@article{Su:2026gmp,
-    author = "Su, Junquan and Khera, Neev and Chowdhuri, Abhishek and Casals, Marc and Yang, Huan",
-    title = "{Gravitational Waves from Green's Function Decomposition for a Kerr black hole: I. Equatorial ISCO Plunge}",
-    eprint = "2608.17943",
-    archivePrefix = "arXiv",
-    primaryClass = "gr-qc",
-    month = "8",
-    year = "2026"
+@article{ynhq-9gst,
+  title = {Gravitational waves from Green's function decomposition for a Kerr black hole: Equatorial innermost stable circular orbit plunge},
+  author = {Su, Junquan and Khera, Neev and Chowdhuri, Abhishek and Casals, Marc and Yang, Huan},
+  journal = {Phys. Rev. D},
+  pages = {},
+  year = {2026},
+  month = {Nov},
+  publisher = {American Physical Society},
+  doi = {10.1103/ynhq-9gst},
+  url = {https://link.aps.org/doi/10.1103/ynhq-9gst}
 }
 ```
 
